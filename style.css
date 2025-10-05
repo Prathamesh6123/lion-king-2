@@ -1,0 +1,69 @@
+
+  body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  font-family: 'Times New Roman', serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.logo {
+  max-width: 400px;
+  height: auto;
+  margin-bottom: 30px;
+}
+
+.lion-king-button {
+  background-color: white;
+  color: black;
+  font-family: 'Times New Roman', serif;
+  font-size: 28px;
+  font-weight: bold;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.lion-king-button:hover {
+  transform: scale(1.05);
+}
+
+.year-section {
+  text-align: center;
+}
+
+.year-btn {
+  background-color: white;
+  color: black;
+  font-size: 20px;
+  font-family: 'Times New Roman', serif;
+  padding: 10px 25px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-transform: uppercase;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+  transition: background-color 0.3s ease;
+}
+
+.year-btn:hover {
+  background-color: #ddd;
+}
